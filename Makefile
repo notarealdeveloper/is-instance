@@ -33,3 +33,7 @@ push-prod:
 
 pull-prod:
 	pip install $(PKG)
+
+
+.PHONY: db
+db: ; @cat -- README.md
